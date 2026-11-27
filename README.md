@@ -14,7 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-[![frostime's GitHub stats](https://github-readme-stats.vercel.app/api?username=frostime)](https://github.com/anuraghazra/github-readme-stats)
-
+[![frostime's GitHub stats](https://github-stats-extended.vercel.app/api?username=frostime)](https://github.com/stats-organization/github-stats-extended)
 <!-- ![frostime's GitHub Repository Contribution stats](https://github-contributor-stats.vercel.app/api?username=frostime) -->
